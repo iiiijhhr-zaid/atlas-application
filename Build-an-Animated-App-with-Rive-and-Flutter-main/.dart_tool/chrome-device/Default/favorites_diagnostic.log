@@ -1,0 +1,26 @@
+2026-01-13 00:25:56.905: [INFO] VisibilityChanged: 0
+2026-01-13 00:25:56.938: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.939: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.939: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.940: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.940: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.941: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.942: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.943: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.943: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.944: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.945: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:56.950: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-01-13 00:25:56.950: [INFO] OnDoneLoading sync enabled: 0
+2026-01-13 00:25:57.015: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-01-13 00:25:57.223: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-01-13 00:25:57.227: [INFO] Primary account changed.
+2026-01-13 00:25:57.227: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-01-13 00:25:57.233: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-01-13 00:26:00.323: [INFO] BookmarkNodeAdded, ABU: 0
+2026-01-13 00:26:00.324: [INFO] BookmarkNodeAdded, ABU: 0
+2026-01-13 00:26:00.513: [INFO] Sync initialization duration: 2930ms
+2026-01-13 00:55:57.288: [INFO] VisibilityChanged: 0
+2026-01-13 00:55:57.338: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-01-13 00:55:57.338: [INFO] OnDoneLoading sync enabled: 1
+2026-01-13 00:55:59.743: [INFO] Sync initialization duration: 1730ms

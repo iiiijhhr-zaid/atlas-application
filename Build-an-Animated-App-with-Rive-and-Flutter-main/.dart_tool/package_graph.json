@@ -10,7 +10,9 @@
         "cupertino_icons",
         "flutter",
         "flutter_svg",
-        "rive"
+        "font_awesome_flutter",
+        "rive",
+        "url_launcher"
       ],
       "devDependencies": [
         "flutter_lints",
@@ -19,7 +21,7 @@
     },
     {
       "name": "flutter_lints",
-      "version": "4.0.0",
+      "version": "2.0.3",
       "dependencies": [
         "lints"
       ]
@@ -43,6 +45,13 @@
       ]
     },
     {
+      "name": "font_awesome_flutter",
+      "version": "10.12.0",
+      "dependencies": [
+        "flutter"
+      ]
+    },
+    {
       "name": "flutter_svg",
       "version": "2.2.3",
       "dependencies": [
@@ -55,7 +64,7 @@
     },
     {
       "name": "rive",
-      "version": "0.13.20",
+      "version": "0.12.4",
       "dependencies": [
         "collection",
         "flutter",
@@ -72,6 +81,20 @@
       "dependencies": []
     },
     {
+      "name": "url_launcher",
+      "version": "6.3.2",
+      "dependencies": [
+        "flutter",
+        "url_launcher_android",
+        "url_launcher_ios",
+        "url_launcher_linux",
+        "url_launcher_macos",
+        "url_launcher_platform_interface",
+        "url_launcher_web",
+        "url_launcher_windows"
+      ]
+    },
+    {
       "name": "flutter",
       "version": "0.0.0",
       "dependencies": [
@@ -85,7 +108,7 @@
     },
     {
       "name": "lints",
-      "version": "4.0.0",
+      "version": "2.1.1",
       "dependencies": []
     },
     {
@@ -210,7 +233,7 @@
     },
     {
       "name": "rive_common",
-      "version": "0.4.15",
+      "version": "0.2.8",
       "dependencies": [
         "collection",
         "ffi",
@@ -219,8 +242,7 @@
         "graphs",
         "http",
         "meta",
-        "plugin_platform_interface",
-        "web"
+        "plugin_platform_interface"
       ]
     },
     {
@@ -235,6 +257,64 @@
       "version": "0.0.0",
       "dependencies": [
         "flutter"
+      ]
+    },
+    {
+      "name": "url_launcher_windows",
+      "version": "3.1.5",
+      "dependencies": [
+        "flutter",
+        "url_launcher_platform_interface"
+      ]
+    },
+    {
+      "name": "url_launcher_web",
+      "version": "2.4.1",
+      "dependencies": [
+        "flutter",
+        "flutter_web_plugins",
+        "url_launcher_platform_interface",
+        "web"
+      ]
+    },
+    {
+      "name": "url_launcher_platform_interface",
+      "version": "2.3.2",
+      "dependencies": [
+        "flutter",
+        "plugin_platform_interface"
+      ]
+    },
+    {
+      "name": "url_launcher_macos",
+      "version": "3.2.5",
+      "dependencies": [
+        "flutter",
+        "url_launcher_platform_interface"
+      ]
+    },
+    {
+      "name": "url_launcher_linux",
+      "version": "3.2.2",
+      "dependencies": [
+        "flutter",
+        "url_launcher_platform_interface"
+      ]
+    },
+    {
+      "name": "url_launcher_ios",
+      "version": "6.3.6",
+      "dependencies": [
+        "flutter",
+        "url_launcher_platform_interface"
+      ]
+    },
+    {
+      "name": "url_launcher_android",
+      "version": "6.3.28",
+      "dependencies": [
+        "flutter",
+        "url_launcher_platform_interface"
       ]
     },
     {
@@ -357,7 +437,7 @@
     },
     {
       "name": "ffi",
-      "version": "2.1.4",
+      "version": "2.1.5",
       "dependencies": []
     },
     {

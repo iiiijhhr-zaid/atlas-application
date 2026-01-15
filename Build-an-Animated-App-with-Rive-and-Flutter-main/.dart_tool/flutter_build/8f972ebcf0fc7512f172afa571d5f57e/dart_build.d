@@ -1,0 +1,1 @@
+ C:\\Users\\iiiij\\Downloads\\Build-an-Animated-App-with-Rive-and-Flutter-main\\Build-an-Animated-App-with-Rive-and-Flutter-main\\.dart_tool\\flutter_build\\8f972ebcf0fc7512f172afa571d5f57e\\dart_build_result.json: 

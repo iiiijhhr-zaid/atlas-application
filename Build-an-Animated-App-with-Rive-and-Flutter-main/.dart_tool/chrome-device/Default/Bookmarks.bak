@@ -1,0 +1,62 @@
+{
+   "checksum": "cac6d94ac6ee25ee8cdd0a623b787ff9",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13321052443060799",
+            "date_last_used": "0",
+            "guid": "30e38507-f4a3-4e6b-896a-cdbc91209853",
+            "id": "6",
+            "name": "MSN الإمارات | أهم وآخر الأخبار في الإمارات، الأردن، لبنان، العراق، الخليج، والعالم - Outlook, Skype, Hotmail",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.msn.com/ar-ae/?ocid=iehp",
+            "visit_count": 0
+         }, {
+            "date_added": "13322958675494889",
+            "date_last_used": "0",
+            "guid": "28187cdd-ad32-4422-b8e6-08d0ec491694",
+            "id": "7",
+            "name": "حسين الجسمي - ليه (حصرياً) | 2022 - YouTube Music - Bing video",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.bing.com/videos/search?&q=%d8%a7%d8%ba%d8%a7%d9%86%d9%8a&docid=608042884411243393&mid=9ADFDFA4D50C472D52009ADFDFA4D50C472D5200&view=detail&FORM=VDRVSR&ajaxhist=0",
+            "visit_count": 0
+         } ],
+         "date_added": "13412737556722672",
+         "date_last_used": "0",
+         "date_modified": "13322958675494889",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13412737556722672",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13412737556722672",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCDpDurSbAQAAKg4QABgBIAAoBjAAOABAABIAKhhZSk94R2lJd0QzUXcvVzhPZzRFZGZnPT1IA6AGDBKsAQgGEqcBChx2NHZ4WnlqMFBlQVBzVGNBSHBWNjV1V0NTb009EiQzMGUzODUwNy1mNGEzLTRlNmItODk2YS1jZGJjOTEyMDk4NTMYACAAKAAww+OL3+UwOKvki9/lMECr5Ivf5TBKHG5VSkdQcTdsN21jcWJRTVI4clFrWjdkeVhaYz1aHiIcb25qbFk3Wk9TRC9XOUErVXlSQTZZYldEN2tvPWUydFUjwj4CYAUSjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkNTJiYzAxMGYtMGJkOC01NTYwLTkzOTQtZTRkMmE4NGVmMDJjGAAgACgAMMjq0vfVMDjc7NL31TBA3OzS99UwShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAEq0BCAcSqAEKHHZOREdQcGFmZXA0NGM2YnQyeU1oRW41MHlHcz0SJDI4MTg3Y2RkLWFkMzItNDQyMi1iOGU2LTA4ZDBlYzQ5MTY5NBgAIAAoADC6rtb3rTM48v+F7OwwQPL/hezsMEocMW1ZbWx0OEQzNVE0R25jLzl5TktXa0g0TkxFPVofIh23UWtWQWFBTzVPSWVIeEFYdkt4cDJIWjlLbkRBPWX08Esowj4CYAUSjgEIAhKJAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkOTRjMjQ3NTgtYmIxYS01MDdjLThmMDMtYWE0MmIwMTdiNGNlGAAgACgAMMjq0vfVMDj77NL31TBA++zS99UwShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAAMI+AmAAEo4BCAMSiQEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SJDNlMTljMjkzLTY5MzMtNWUzNi1hN2VlLTQyNTY1MzlmMDRiMRgAIAAoADDI6tL31TA4iO7S99UwQIju0vfVMEoceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPVoAZQAAAADCPgJgADAAOAA=",
+   "version": 1
+}
